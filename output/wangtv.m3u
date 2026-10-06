@@ -1,10 +1,8 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml,https://cdn.jsdelivr.net/gh/CUSCO888/epg@master/guide.xml,https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/e.xml"
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视中文台.png" group-title="🇭🇰港澳",凤凰中文
-http://c.123.rr.kg/163189/fhzw
+http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.m3u8
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="🇭🇰港澳",凤凰资讯
-http://c.123.rr.kg/163189/fhzx
-#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视香港台.png" group-title="🇭🇰港澳",凤凰香港
-http://c.123.rr.kg/163189/fhhk
+http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
 #EXTINF:-1 tvg-name="凤凰电影" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视电影台.png" group-title="🇭🇰港澳",凤凰电影
 http://122.224.58.42:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0$浙江/绍兴/电信
 #EXTINF:-1 tvg-id="星空国际" tvg-name="星空国际" tvg-logo="https://live.fanmingming.cn/tv/星空卫视.png" group-title="🇭🇰港澳",星空国际
@@ -64,17 +62,17 @@ http://iptv.4666888.xyz/iptv2A.php?id=45
 #EXTINF:-1 tvg-name="镜新闻" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/镜新闻.png" group-title="🇹🇼台湾",镜新闻绿
 http://rihou.cc:555/tv/镜新闻
 #EXTINF:-1 tvg-name="民视新闻" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/民视新闻台.png" group-title="🇹🇼台湾",民视新闻绿
-http://211.72.174.95:8117/0.ts
+http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
 #EXTINF:-1 tvg-name="台视新闻" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/台视新闻.png" group-title="🇹🇼台湾",台视新闻中
-http://74.91.26.218:82/live/ttvnews.m3u8
+http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
 #EXTINF:-1 tvg-name="中视新闻" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/中视新闻.png" group-title="🇹🇼台湾",中视新闻蓝
-http://74.91.26.218:82/live/ctvnews.m3u8
+https://live.catvod.com/live.php?id=zhongshinews_twn
 #EXTINF:-1 tvg-name="华视新闻" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/华视新闻.png" group-title="🇹🇼台湾",华视新闻绿
 http://74.91.26.218:82/live/ctsnews.m3u8
 #EXTINF:-1 tvg-name="中天新聞台" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/中天新聞台.png" group-title="🇹🇼台湾",中天新聞台蓝
 http://220.135.64.124:5050/of-4gtv-4gtv009/index.m3u8?proxy=true
 #EXTINF:-1 tvg-name="寰宇新聞台" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/寰宇新聞台.png" group-title="🇹🇼台湾",寰宇新聞台中
-https://tv.iill.top/4gtv/litv-longturn14
+http://jnzq.ohoyee.com:9080/live/xiangjiaoge-hyxw.m3u8
 #EXTINF:-1 tvg-name="民视第一" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/民视第一.png" group-title="🇹🇼台湾",民视第一
 http://74.91.26.218:82/live/ftvdy.m3u8
 #EXTINF:-1 tvg-name="民视台湾" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/民视台湾.png" group-title="🇹🇼台湾",民视台湾
@@ -144,11 +142,12 @@ https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEar
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/AL_Jazeera.png" group-title="🌏国际新闻",Al Jazeera
 http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/960/index.m3u8
 #EXTINF:-1 tvg-id="i24NEWSEnglishUSA.il" tvg-name="i24NEWS English USA" tvg-logo="https://iptvlogo.pages.dev/tv/JLogo/i24.png/512px-LOGO_i24NEWS.png" group-title="🌏国际新闻",以色列i24NEWS
+https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
 https://fastly.live.brightcove.com/6386790908112/eu-central-1/5377161796001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZXJmajYzLmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNTM3NzE2MTc5NjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI1Mzc3MTYxNzk2MDAxIl0sImp0aSI6IjYzODY3OTA5MDgxMTIifQ._w5c3EwfnEecDCEpDaKuVz07uuEyUb3vXvQN3svv-oU/chunklist.m3u8
 #EXTINF:-1 tvg-name="Newsmax" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/JLogo/Newsmax.png" group-title="🌏国际新闻",Newsmax
 http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 #EXTINF:-1 tvg-name="CNN" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/JLogo/CNN.png" group-title="🌏国际新闻",CNN
-https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+https://jmp2.uk/stvp-ATBD800001VA
 #EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" tvg-logo="https://provider-static.plex.tv/7/epg/channels/logos/gracenote/713ea11a46bcb609bc91c386c29076e6.png" group-title="🌏国际新闻",NBC News NOW
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
 #EXTINF:-1 tvg-id="OAN.us" tvg-name="W14DK-D5" tvg-logo="https://iptvlogo.pages.dev/tv/JLogo/oan.png" group-title="🌏国际新闻",OAN
@@ -159,8 +158,6 @@ https://amg01076-lightningintern-gbnewsnz-samsungnz-rlcsd.amagi.tv/playlist/amg0
 https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/dw.png" group-title="🌏国际新闻",DW
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
-#EXTINF:-1 tvg-name="VOA美國之音" tvg-logo="https://iptvlogo.pages.dev/tv/JLogo/VOA美國之音.png" group-title="🌏国际新闻",VOA美國之音
-https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 #EXTINF:-1 tvg-name="WionNews" tvg-logo="https://iptvlogo.pages.dev/tv/JLogo/WionNews.png" group-title="🌏国际新闻",WionNews
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-name="BLOOMBERG" tvg-logo="https://iptvlogo.pages.dev/tv/JLogo/BLOOMBERG.png" group-title="🌏国际新闻",BLOOMBERG
@@ -365,6 +362,8 @@ https://tbs5.mov3.co/hls/tbs.m3u8
 https://fujitv4.mov3.co/hls/fujitv.m3u8
 #EXTINF:-1 tvg-id="TV_Asahi" tvg-name="テレビ朝日HD" tvg-logo="https://iptvlogo.pages.dev/tv/JLogo/tvasahi.png" group-title="🌸日本",テレビ朝日
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
+#EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="JOTX-DTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/TV_Tokyo_%28Japanese%29_2023.svg/960px-TV_Tokyo_%28Japanese%29_2023.svg.png" group-title="general",JOTX-DTV
+https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 #EXTINF:-1 tvg-dt="98" tvg-id="rch_98" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/239_sexyenterme.png" group-title="🌸日本",セクシーエンタメチャンネル
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-rvariety-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-dt="59" tvg-id="rch_59" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/240_mensneco.png" group-title="🌸日本",おとなの歓楽街 by MEN’S NECO
