@@ -66,13 +66,13 @@ http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
 #EXTINF:-1 tvg-name="台视新闻" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/台视新闻.png" group-title="🇹🇼台湾",台视新闻中
 http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
 #EXTINF:-1 tvg-name="中视新闻" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/中视新闻.png" group-title="🇹🇼台湾",中视新闻蓝
-https://live.catvod.com/live.php?id=zhongshinews_twn
+http://nmk.ioapk.com:5050/of-4gtv-4gtv074/index.m3u8
 #EXTINF:-1 tvg-name="华视新闻" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/华视新闻.png" group-title="🇹🇼台湾",华视新闻绿
-http://74.91.26.218:82/live/ctsnews.m3u8
+http://nmk.ioapk.com:5050/of-4gtv-4gtv052/index.m3u8
 #EXTINF:-1 tvg-name="中天新聞台" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/中天新聞台.png" group-title="🇹🇼台湾",中天新聞台蓝
 http://220.135.64.124:5050/of-4gtv-4gtv009/index.m3u8?proxy=true
-#EXTINF:-1 tvg-name="寰宇新聞台" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/寰宇新聞台.png" group-title="🇹🇼台湾",寰宇新聞台中
-http://jnzq.ohoyee.com:9080/live/xiangjiaoge-hyxw.m3u8
+#EXTINF:-1 tvg-name="寰宇新聞台" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/寰宇新聞台.png" group-title="🇹🇼台湾",寰宇新聞台湾中
+http://nmk.ioapk.com:5050/of-4gtv-4gtv156/index.m3u8
 #EXTINF:-1 tvg-name="民视第一" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/民视第一.png" group-title="🇹🇼台湾",民视第一
 http://74.91.26.218:82/live/ftvdy.m3u8
 #EXTINF:-1 tvg-name="民视台湾" tvg-logo="https://cdn.jsdelivr.net/gh/CUSCO888/IPTV@main/tv/民视台湾.png" group-title="🇹🇼台湾",民视台湾
